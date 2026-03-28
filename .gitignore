@@ -1,0 +1,10 @@
+# Local stuff
+materials
+
+build
+cmake-build-debug
+.cmake
+Testing
+
+.idea
+
